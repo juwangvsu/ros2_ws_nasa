@@ -158,6 +158,9 @@ sudo apt autoremove
 test:
 	LIBRS_FORCE_RSUSB_BACKEND=1 ros2 run realsense2_camera realsense2_camera_node --ros-args   -p enable_depth:=true   -p enable_color:=true   -p pointcloud.enable:=true   -p pointcloud.stream_filter:=2   -p pointcloud.stream_index_filter:=0   -p align_depth.enable:=true
 
+panda5:
+source ros2_ws2/install/setup.bash
+robot@panda5:~/ros2_ws2$ ros2 run realsense2_camera realsense2_camera_node --ros-args   -p enable_depth:=true   -p enable_color:=true 
 	    
 ----------------5/6/26 depth cloud to scan---------------------------    
 pointcloud_to_laserscan_logged_node_depthcloud    
